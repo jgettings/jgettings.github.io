@@ -1,5 +1,4 @@
 import { Card } from 'flowbite-react';
-import { RiDoubleQuotesL, RiDoubleQuotesR } from 'react-icons/ri';
 import data from 'data/index';
 import parse from './basicDataParsing';
 import HistorySummary from './HistorySummary';
