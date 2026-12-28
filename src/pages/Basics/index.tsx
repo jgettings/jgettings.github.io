@@ -30,15 +30,6 @@ const Basics: React.FC = () => {
 
       <HistorySummary linkedInUrl={linkedInUrl} />
       <SkillsSummary />
-      <Card>
-        <div>
-          <RiDoubleQuotesL size="2em" className="mr-2 inline" />
-          I enjoy the challenges of frontend work, especially making things nice
-          to use for everyone even when it's difficult to anticipate how someone
-          will use a feature and advocating for accessibility.
-          <RiDoubleQuotesR size="2em" className="mr-2 inline" />
-        </div>
-      </Card>
     </section>
   );
 };

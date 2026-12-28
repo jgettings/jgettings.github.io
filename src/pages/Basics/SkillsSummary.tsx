@@ -81,8 +81,8 @@ const SkillsSummary: React.FC = () => {
   return (
     <Card>
       Specializing on frontend work in React, Typescript, and similar languages
-      for the past 10 years, prior to that I was across the stack in a few
-      different enterprise languages.
+      for over 10 years, with plenty of full stack experience and interest in
+      streamlining developer processes and tooling.
       <div className="flex flex-wrap justify-center gap-5">
         {icons.map(({ icon, title }) => (
           <span key={title}>{icon({ size: '2em', title })}</span>
