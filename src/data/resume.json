@@ -36,7 +36,7 @@
       "url": "https://bubble.io/",
       "location": "Hybrid - NYC",
       "summary": "No-code platform that lets users build full-featured apps. Mainly working on the editor interface that lets users edit and configure their apps. Founding member of the Developer Experience team.",
-      "skills": {
+      "customSkills": {
         "primary": [
           "SolidJS",
           "Node.js",
@@ -79,7 +79,7 @@
       "url": "https://wagmo.io/",
       "location": "Remote",
       "summary": "Growth-stage Pet insurance startup selling wellness and insurance products to individual consumers directly and to employers as part of their employee benefits. Working almost completely on the frontend but also comfortable jumping into the API code to make minor changes as needed.",
-      "skills": {
+      "customSkills": {
         "primary": [
           "React",
           "Next.js",
@@ -138,7 +138,7 @@
       "url": "https://www.gocrisp.com/",
       "location": "Remote",
       "summary": "Growth-stage SaaS Startup. Helping to reduce food waste by surfacing supply chain data to companies that need it to determine production and shipping needs. Working almost completely on the frontend but also comfortable jumping into the API code to make minor changes as needed.",
-      "skills": {
+      "customSkills": {
         "primary": [
           "Apollo GraphQL",
           "Highcharts",
@@ -213,7 +213,7 @@
       "url": "https://www.anthology.com/",
       "location": "Buffalo, NY",
       "summary": "Higher education software from a well-established startup. Worked on the Course Evaluations product as a full stack developer.",
-      "skills": {
+      "customSkills": {
         "primary": [
           ".NET Framework",
           ".NET Core",
@@ -284,7 +284,7 @@
       "url": "https://www.studiolabs.com/",
       "location": "Buffalo, NY",
       "summary": "Agency doing development work for small businesses based in Buffalo and NYC. Microsites in wordpress and small ecommerce webapps and mobile apps.",
-      "skills": {
+      "customSkills": {
         "primary": [
           "PHP",
           "Wordpress",
@@ -333,7 +333,7 @@
       "url": "https://localedge.com/",
       "location": "Buffalo, NY",
       "summary": "Digital media company owned by Hearst. Offering services for SEO, SMM, SEM, and custom websites to SMB customers. Mostly working on maintaining and creating internal tools to support these functions.",
-      "skills": {
+      "customSkills": {
         "primary": [
           "Java",
           "JSP",
@@ -381,7 +381,7 @@
       "url": "hhttps://www.flexovitabrasives.com/",
       "location": "Buffalo, NY",
       "summary": "Manufacturing company for abrasive products, mainly grinding discs. Maintaining legacy systems for internal tools. Working on a very small IT team and occasionally helping on IT tasks in addition to primary role of maintaining applications.",
-      "skills": {
+      "customSkills": {
         "primary": [
           "COBOL",
           "Java Applets",

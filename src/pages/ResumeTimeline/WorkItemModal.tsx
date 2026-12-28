@@ -53,39 +53,39 @@ const WorkItemModal: React.FC = () => {
           ))}
         </List>
 
-        {work.skills && (
+        {work.customSkills && (
           <>
             <Heading>Technical Skills and Tools</Heading>
             <dl className="text-gray-500 dark:text-gray-300">
-              {work.skills.primary && (
+              {work.customSkills?.primary && (
                 <>
                   <dt>Primary</dt>
                   <dd>
                     <KeywordsPipeList
                       className={keywordListClasses}
-                      keywords={work.skills.primary}
+                      keywords={work.customSkills?.primary}
                     />
                   </dd>
                 </>
               )}
-              {work.skills.tools && (
+              {work.customSkills?.tools && (
                 <>
                   <dt>Tools</dt>
                   <dd>
                     <KeywordsPipeList
                       className={keywordListClasses}
-                      keywords={work.skills.tools}
+                      keywords={work.customSkills?.tools}
                     />
                   </dd>
                 </>
               )}
-              {work.skills.other && (
+              {work.customSkills?.other && (
                 <>
                   <dt>Other</dt>
                   <dd>
                     <KeywordsPipeList
                       className={keywordListClasses}
-                      keywords={work.skills.other}
+                      keywords={work.customSkills?.other}
                     />
                   </dd>
                 </>

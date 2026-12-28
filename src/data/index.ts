@@ -12,7 +12,7 @@ const AdditionalFields = z.object({
   }),
   work: z.array(
     z.object({
-      skills: z
+      customSkills: z
         .object({
           primary: z.array(z.string()).optional(),
           tools: z.array(z.string()).optional(),
